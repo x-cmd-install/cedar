@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
-- **Fuzzing** (0/10) — project is not fuzzed
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## Source
 
@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,906 · **Forks**: 200 · **Open issues**: 556 · **Contributors**: 77
+- **Stars**: 1,909 · **Forks**: 200 · **Open issues**: 556 · **Contributors**: 77
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 7 | 48 | 8 | 6 | 5 | 54 |
-| last60d | 2026-09-29 | 10 | 93 | 18 | 11 | 17 | 84 |
-| 90d | 2026-08-30 | 13 | 124 | 23 | 14 | 22 | 116 |
-| last180d | 2026-06-01 | 22 | 254 | 26 | 24 | 32 | 230 |
-| 360d | 2025-12-03 | 28 | 549 | 28 | 40 | 49 | 481 |
-| last720d | 2024-12-08 | 60 | 1054 | 33 | 100 | 85 | 883 |
+| 30d | 2026-10-30 | 7 | 46 | 8 | 6 | 5 | 54 |
+| last60d | 2026-09-30 | 10 | 90 | 18 | 11 | 17 | 84 |
+| 90d | 2026-08-31 | 13 | 121 | 23 | 14 | 22 | 116 |
+| last180d | 2026-06-02 | 21 | 254 | 26 | 24 | 31 | 230 |
+| 360d | 2025-12-04 | 28 | 549 | 28 | 40 | 49 | 481 |
+| last720d | 2024-12-09 | 60 | 1050 | 33 | 100 | 85 | 883 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for cedar lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:16:55Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:58:48Z._
