@@ -32,7 +32,7 @@ x install cedar
 
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## 源代码
 
@@ -47,7 +47,7 @@ x install cedar
 
 ## 流行度
 
-- **Star**: 1,909 · **Fork**: 200 · **开放 issue**: 556 · **贡献者**: 77
+- **Star**: 1,911 · **Fork**: 200 · **开放 issue**: 556 · **贡献者**: 77
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install cedar
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 7 | 46 | 8 | 6 | 5 | 54 |
-| last60d | 2026-09-30 | 10 | 90 | 18 | 11 | 17 | 84 |
-| 90d | 2026-08-31 | 13 | 121 | 23 | 14 | 22 | 116 |
-| last180d | 2026-06-02 | 21 | 254 | 26 | 24 | 31 | 230 |
-| 360d | 2025-12-04 | 28 | 549 | 28 | 40 | 49 | 481 |
-| last720d | 2024-12-09 | 60 | 1050 | 33 | 100 | 85 | 883 |
+| 30d | 2026-10-31 | 7 | 46 | 8 | 6 | 5 | 44 |
+| last60d | 2026-10-01 | 10 | 90 | 18 | 11 | 15 | 81 |
+| 90d | 2026-09-01 | 13 | 119 | 22 | 13 | 22 | 108 |
+| last180d | 2026-06-03 | 21 | 252 | 26 | 23 | 30 | 219 |
+| 360d | 2025-12-05 | 28 | 549 | 28 | 40 | 49 | 477 |
+| last720d | 2024-12-10 | 60 | 1050 | 33 | 100 | 85 | 880 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ cedar 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T07:58:49Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T10:26:01Z._
