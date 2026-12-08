@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
-- **Fuzzing** (0/10) — project is not fuzzed
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## Source
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,925 · **Forks**: 203 · **Open issues**: 559 · **Contributors**: 79
+- **Stars**: 1,933 · **Forks**: 205 · **Open issues**: 562 · **Contributors**: 79
 
 ## Totals (cumulative)
 
-- **Releases**: 92 · **Merged PRs**: 1967 · **Open PRs**: 31 · **Closed issues**: 410 · **Open issues**: 149 · **Commits**: 1623
+- **Releases**: 92 · **Merged PRs**: 1967 · **Open PRs**: 35 · **Closed issues**: 412 · **Open issues**: 150 · **Commits**: 1623
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 4 | 46 | 6 | 7 | 4 | 0 |
-| last60d | 2026-10-07 | 10 | 93 | 16 | 14 | 13 | 0 |
-| 90d | 2026-09-07 | 13 | 122 | 19 | 17 | 21 | 0 |
-| last180d | 2026-06-09 | 21 | 245 | 24 | 28 | 28 | 0 |
-| 360d | 2025-12-11 | 27 | 544 | 26 | 45 | 47 | 0 |
-| last720d | 2024-12-16 | 60 | 1049 | 31 | 104 | 82 | 880 |
+| 30d | 2026-11-08 | 4 | 45 | 10 | 7 | 6 | 39 |
+| last60d | 2026-10-09 | 10 | 90 | 20 | 14 | 14 | 83 |
+| 90d | 2026-09-09 | 13 | 120 | 23 | 18 | 22 | 107 |
+| last180d | 2026-06-11 | 19 | 239 | 27 | 29 | 30 | 213 |
+| 360d | 2025-12-13 | 27 | 540 | 30 | 46 | 48 | 472 |
+| last720d | 2024-12-18 | 60 | 1045 | 35 | 106 | 82 | 878 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for cedar lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:36:22Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:12:45Z._
