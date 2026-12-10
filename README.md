@@ -14,11 +14,11 @@ x install cedar
 
 ## Code insight
 
-Total: **202,806** lines of code across **474** files in the top 5 languages.
+Total: **202,821** lines of code across **474** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 196,275 | 12,085 | 17,243 | 381 |
+| Rust | 196,290 | 12,085 | 17,244 | 381 |
 | Json | 5,091 | 0 | 1 | 79 |
 | Toml | 532 | 48 | 87 | 11 |
 | Yaml | 299 | 0 | 2 | 1 |
@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `cedar-policy-symcc-v0.9.1` (2026-11-25)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-09
 
 ## Popularity
 
-- **Stars**: 1,934 · **Forks**: 206 · **Open issues**: 562 · **Contributors**: 80
+- **Stars**: 1,936 · **Forks**: 206 · **Open issues**: 562 · **Contributors**: 81
 
 ## Totals (cumulative)
 
-- **Releases**: 92 · **Merged PRs**: 1972 · **Open PRs**: 32 · **Closed issues**: 414 · **Open issues**: 148 · **Commits**: 1628
+- **Releases**: 92 · **Merged PRs**: 1973 · **Open PRs**: 35 · **Closed issues**: 414 · **Open issues**: 148 · **Commits**: 1629
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 4 | 49 | 7 | 8 | 5 | 44 |
-| last60d | 2026-10-10 | 10 | 95 | 17 | 15 | 13 | 88 |
-| 90d | 2026-09-10 | 13 | 122 | 20 | 19 | 21 | 112 |
-| last180d | 2026-06-12 | 19 | 243 | 24 | 30 | 29 | 218 |
-| 360d | 2025-12-14 | 27 | 545 | 27 | 48 | 46 | 477 |
-| last720d | 2024-12-19 | 60 | 1048 | 32 | 106 | 80 | 883 |
+| 30d | 2026-11-10 | 4 | 47 | 10 | 8 | 5 | 45 |
+| last60d | 2026-10-11 | 10 | 96 | 20 | 15 | 13 | 89 |
+| 90d | 2026-09-11 | 13 | 122 | 23 | 18 | 21 | 113 |
+| last180d | 2026-06-13 | 19 | 244 | 27 | 30 | 29 | 219 |
+| 360d | 2025-12-15 | 27 | 542 | 30 | 48 | 46 | 478 |
+| last720d | 2024-12-20 | 60 | 1047 | 35 | 106 | 80 | 882 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for cedar lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:29:41Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:45:45Z._
