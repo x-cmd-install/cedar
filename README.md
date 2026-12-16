@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
-- **Fuzzing** (0/10) — project is not fuzzed
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## Source
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `cedar-policy-symcc-v0.9.1` (2026-11-25)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-16
 
 ## Popularity
 
-- **Stars**: 1,956 · **Forks**: 208 · **Open issues**: 566 · **Contributors**: 82
+- **Stars**: 1,960 · **Forks**: 208 · **Open issues**: 566 · **Contributors**: 82
 
 ## Totals (cumulative)
 
-- **Releases**: 92 · **Merged PRs**: 1979 · **Open PRs**: 38 · **Closed issues**: 417 · **Open issues**: 149 · **Commits**: 1635
+- **Releases**: 92 · **Merged PRs**: 1982 · **Open PRs**: 38 · **Closed issues**: 420 · **Open issues**: 146 · **Commits**: 1637
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 4 | 44 | 12 | 8 | 7 | 37 |
-| last60d | 2026-10-16 | 10 | 93 | 19 | 17 | 12 | 87 |
-| 90d | 2026-09-16 | 10 | 121 | 26 | 20 | 23 | 113 |
-| last180d | 2026-06-18 | 19 | 241 | 30 | 33 | 30 | 214 |
-| 360d | 2025-12-20 | 27 | 546 | 33 | 49 | 47 | 481 |
-| last720d | 2024-12-25 | 60 | 1052 | 38 | 108 | 81 | 887 |
+| 30d | 2026-11-16 | 4 | 40 | 12 | 8 | 7 | 39 |
+| last60d | 2026-10-17 | 10 | 96 | 19 | 17 | 12 | 89 |
+| 90d | 2026-09-17 | 10 | 122 | 26 | 20 | 23 | 115 |
+| last180d | 2026-06-19 | 19 | 241 | 30 | 32 | 30 | 216 |
+| 360d | 2025-12-21 | 27 | 549 | 33 | 50 | 46 | 483 |
+| last720d | 2024-12-26 | 60 | 1055 | 38 | 109 | 80 | 889 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for cedar lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:03:34Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:25:09Z._
