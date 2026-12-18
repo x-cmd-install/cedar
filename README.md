@@ -26,13 +26,13 @@ Total: **203,068** lines of code across **474** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.2 / 10**
+Overall score: **7.1 / 10**
 
 Lowest-scoring checks:
 
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (2/10) — badge detected: InProgress
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -47,30 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,961 · **Forks**: 208 · **Open issues**: 566 · **Contributors**: 82
+- **Stars**: 1,964 · **Forks**: 209 · **Open issues**: 567 · **Contributors**: 82
 
 ## Totals (cumulative)
 
-- **Releases**: 95 · **Merged PRs**: 1983 · **Open PRs**: 39 · **Closed issues**: 420 · **Open issues**: 146 · **Commits**: 1638
+- **Releases**: 95 · **Merged PRs**: 1983 · **Open PRs**: 41 · **Closed issues**: 420 · **Open issues**: 147 · **Commits**: 1638
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 4 | 38 | 13 | 7 | 7 | 40 |
-| last60d | 2026-10-18 | 10 | 97 | 20 | 17 | 12 | 90 |
-| 90d | 2026-09-18 | 13 | 122 | 27 | 20 | 23 | 116 |
-| last180d | 2026-06-20 | 22 | 242 | 31 | 32 | 30 | 217 |
-| 360d | 2025-12-22 | 30 | 548 | 34 | 50 | 46 | 484 |
-| last720d | 2024-12-27 | 63 | 1056 | 39 | 109 | 80 | 890 |
-
-## Distribution status
-
-Reported by **7** distros on [repology.org](https://repology.org/project/cedar). **1** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `4.15.0` | ⚠️ outdated |
+| 30d | 2026-11-18 | 4 | 37 | 15 | 6 | 8 | 40 |
+| last60d | 2026-10-19 | 10 | 96 | 22 | 16 | 13 | 90 |
+| 90d | 2026-09-19 | 13 | 122 | 29 | 20 | 24 | 116 |
+| last180d | 2026-06-21 | 22 | 242 | 33 | 32 | 31 | 217 |
+| 360d | 2025-12-23 | 30 | 545 | 36 | 50 | 47 | 484 |
+| last720d | 2024-12-28 | 63 | 1056 | 41 | 109 | 81 | 889 |
 
 ## Improve this data
 
@@ -81,4 +73,4 @@ Install metadata for cedar lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T09:48:46Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:54:14Z._

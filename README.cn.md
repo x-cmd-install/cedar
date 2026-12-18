@@ -26,13 +26,13 @@ x install cedar
 
 ## OpenSSF Scorecard 评分
 
-总评分: **7.2 / 10**
+总评分: **7.1 / 10**
 
 评分最低的几项:
 
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (2/10) — badge detected: InProgress
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## 源代码
 
@@ -47,30 +47,22 @@ x install cedar
 
 ## 流行度
 
-- **Star**: 1,961 · **Fork**: 208 · **开放 issue**: 566 · **贡献者**: 82
+- **Star**: 1,964 · **Fork**: 209 · **开放 issue**: 567 · **贡献者**: 82
 
 ## 累计统计
 
-- **发布数**: 95 · **已合并 PR**: 1983 · **开放 PR**: 39 · **已关闭 issue**: 420 · **开放 issue**: 146 · **提交数**: 1638
+- **发布数**: 95 · **已合并 PR**: 1983 · **开放 PR**: 41 · **已关闭 issue**: 420 · **开放 issue**: 147 · **提交数**: 1638
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 4 | 38 | 13 | 7 | 7 | 40 |
-| last60d | 2026-10-18 | 10 | 97 | 20 | 17 | 12 | 90 |
-| 90d | 2026-09-18 | 13 | 122 | 27 | 20 | 23 | 116 |
-| last180d | 2026-06-20 | 22 | 242 | 31 | 32 | 30 | 217 |
-| 360d | 2025-12-22 | 30 | 548 | 34 | 50 | 46 | 484 |
-| last720d | 2024-12-27 | 63 | 1056 | 39 | 109 | 80 | 890 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/cedar) 上共有 **7** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**6** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Nix unstable | `4.15.0` | ⚠️ outdated |
+| 30d | 2026-11-18 | 4 | 37 | 15 | 6 | 8 | 40 |
+| last60d | 2026-10-19 | 10 | 96 | 22 | 16 | 13 | 90 |
+| 90d | 2026-09-19 | 13 | 122 | 29 | 20 | 24 | 116 |
+| last180d | 2026-06-21 | 22 | 242 | 33 | 32 | 31 | 217 |
+| 360d | 2025-12-23 | 30 | 545 | 36 | 50 | 47 | 484 |
+| last720d | 2024-12-28 | 63 | 1056 | 41 | 109 | 81 | 889 |
 
 ## 改进这些数据
 
@@ -81,4 +73,4 @@ cedar 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261217.yml` · 2026-12-17T09:48:47Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T05:54:15Z._
