@@ -26,13 +26,13 @@ x install cedar
 
 ## OpenSSF Scorecard 评分
 
-总评分: **7.1 / 10**
+总评分: **7.2 / 10**
 
 评分最低的几项:
 
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## 源代码
 
@@ -47,7 +47,7 @@ x install cedar
 
 ## 流行度
 
-- **Star**: 1,965 · **Fork**: 210 · **开放 issue**: 567 · **贡献者**: 82
+- **Star**: 1,966 · **Fork**: 210 · **开放 issue**: 567 · **贡献者**: 82
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install cedar
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 4 | 32 | 15 | 6 | 8 | 40 |
-| last60d | 2026-10-20 | 10 | 95 | 22 | 16 | 12 | 90 |
-| 90d | 2026-09-20 | 13 | 122 | 29 | 20 | 24 | 116 |
-| last180d | 2026-06-22 | 22 | 237 | 33 | 32 | 31 | 217 |
-| 360d | 2025-12-24 | 30 | 545 | 36 | 50 | 47 | 484 |
-| last720d | 2024-12-29 | 63 | 1056 | 41 | 109 | 81 | 889 |
+| 30d | 2026-11-20 | 4 | 27 | 14 | 6 | 7 | 40 |
+| last60d | 2026-10-21 | 10 | 88 | 20 | 14 | 12 | 90 |
+| 90d | 2026-09-21 | 13 | 122 | 29 | 20 | 23 | 116 |
+| last180d | 2026-06-23 | 20 | 234 | 33 | 32 | 31 | 217 |
+| 360d | 2025-12-25 | 30 | 545 | 36 | 50 | 47 | 484 |
+| last720d | 2024-12-30 | 63 | 1053 | 41 | 109 | 81 | 889 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ cedar 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T05:41:08Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T05:32:20Z._

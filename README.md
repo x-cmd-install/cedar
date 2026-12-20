@@ -26,13 +26,13 @@ Total: **203,068** lines of code across **474** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.1 / 10**
+Overall score: **7.2 / 10**
 
 Lowest-scoring checks:
 
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,965 · **Forks**: 210 · **Open issues**: 567 · **Contributors**: 82
+- **Stars**: 1,966 · **Forks**: 210 · **Open issues**: 567 · **Contributors**: 82
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 4 | 32 | 15 | 6 | 8 | 40 |
-| last60d | 2026-10-20 | 10 | 95 | 22 | 16 | 12 | 90 |
-| 90d | 2026-09-20 | 13 | 122 | 29 | 20 | 24 | 116 |
-| last180d | 2026-06-22 | 22 | 237 | 33 | 32 | 31 | 217 |
-| 360d | 2025-12-24 | 30 | 545 | 36 | 50 | 47 | 484 |
-| last720d | 2024-12-29 | 63 | 1056 | 41 | 109 | 81 | 889 |
+| 30d | 2026-11-20 | 4 | 27 | 14 | 6 | 7 | 40 |
+| last60d | 2026-10-21 | 10 | 88 | 20 | 14 | 12 | 90 |
+| 90d | 2026-09-21 | 13 | 122 | 29 | 20 | 23 | 116 |
+| last180d | 2026-06-23 | 20 | 234 | 33 | 32 | 31 | 217 |
+| 360d | 2025-12-25 | 30 | 545 | 36 | 50 | 47 | 484 |
+| last720d | 2024-12-30 | 63 | 1053 | 41 | 109 | 81 | 889 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for cedar lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:41:07Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:32:19Z._
