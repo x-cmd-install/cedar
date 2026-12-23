@@ -14,11 +14,11 @@ x install cedar
 
 ## Code insight
 
-Total: **203,068** lines of code across **474** files in the top 5 languages.
+Total: **203,327** lines of code across **474** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 196,537 | 12,093 | 17,256 | 381 |
+| Rust | 196,796 | 12,106 | 17,271 | 381 |
 | Json | 5,091 | 0 | 1 | 79 |
 | Toml | 532 | 49 | 87 | 11 |
 | Yaml | 299 | 0 | 2 | 1 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `cedar-policy-cli-v4.16.0` (2026-12-16)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 
 ## Popularity
 
-- **Stars**: 1,974 · **Forks**: 211 · **Open issues**: 568 · **Contributors**: 83
+- **Stars**: 1,979 · **Forks**: 213 · **Open issues**: 570 · **Contributors**: 83
 
 ## Totals (cumulative)
 
-- **Releases**: 95 · **Merged PRs**: 1986 · **Open PRs**: 44 · **Closed issues**: 420 · **Open issues**: 148 · **Commits**: 1641
+- **Releases**: 95 · **Merged PRs**: 1990 · **Open PRs**: 46 · **Closed issues**: 420 · **Open issues**: 150 · **Commits**: 1645
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 4 | 29 | 16 | 6 | 8 | 27 |
-| last60d | 2026-10-23 | 10 | 88 | 23 | 14 | 13 | 86 |
-| 90d | 2026-09-23 | 13 | 123 | 31 | 19 | 23 | 110 |
-| last180d | 2026-06-25 | 19 | 230 | 36 | 31 | 32 | 208 |
-| 360d | 2025-12-27 | 30 | 547 | 39 | 50 | 48 | 475 |
-| last720d | 2025-01-01 | 63 | 1051 | 44 | 109 | 81 | 884 |
+| 30d | 2026-11-23 | 4 | 33 | 18 | 5 | 10 | 31 |
+| last60d | 2026-10-24 | 10 | 91 | 25 | 14 | 15 | 90 |
+| 90d | 2026-09-24 | 13 | 127 | 32 | 19 | 25 | 114 |
+| last180d | 2026-06-26 | 19 | 231 | 38 | 30 | 34 | 212 |
+| 360d | 2025-12-28 | 30 | 551 | 41 | 50 | 50 | 479 |
+| last720d | 2025-01-02 | 63 | 1054 | 46 | 109 | 83 | 888 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for cedar lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:35:38Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:01:28Z._
