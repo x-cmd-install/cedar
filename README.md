@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,979 · **Forks**: 213 · **Open issues**: 570 · **Contributors**: 83
+- **Stars**: 1,981 · **Forks**: 215 · **Open issues**: 572 · **Contributors**: 83
 
 ## Totals (cumulative)
 
-- **Releases**: 95 · **Merged PRs**: 1990 · **Open PRs**: 46 · **Closed issues**: 420 · **Open issues**: 150 · **Commits**: 1645
+- **Releases**: 95 · **Merged PRs**: 1990 · **Open PRs**: 48 · **Closed issues**: 420 · **Open issues**: 152 · **Commits**: 1645
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 4 | 33 | 18 | 5 | 10 | 31 |
-| last60d | 2026-10-24 | 10 | 91 | 25 | 14 | 15 | 90 |
-| 90d | 2026-09-24 | 13 | 127 | 32 | 19 | 25 | 114 |
-| last180d | 2026-06-26 | 19 | 231 | 38 | 30 | 34 | 212 |
-| 360d | 2025-12-28 | 30 | 551 | 41 | 50 | 50 | 479 |
-| last720d | 2025-01-02 | 63 | 1054 | 46 | 109 | 83 | 888 |
+| 30d | 2026-11-24 | 4 | 32 | 20 | 5 | 12 | 31 |
+| last60d | 2026-10-25 | 10 | 89 | 24 | 14 | 17 | 90 |
+| 90d | 2026-09-25 | 13 | 126 | 33 | 19 | 26 | 114 |
+| last180d | 2026-06-27 | 19 | 231 | 40 | 30 | 36 | 212 |
+| 360d | 2025-12-29 | 30 | 551 | 43 | 50 | 52 | 479 |
+| last720d | 2025-01-03 | 63 | 1051 | 48 | 109 | 85 | 887 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for cedar lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:01:28Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:34:28Z._
