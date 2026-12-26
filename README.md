@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
-- **Fuzzing** (0/10) — project is not fuzzed
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## Source
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,984 · **Forks**: 215 · **Open issues**: 572 · **Contributors**: 83
+- **Stars**: 1,987 · **Forks**: 216 · **Open issues**: 572 · **Contributors**: 83
 
 ## Totals (cumulative)
 
-- **Releases**: 95 · **Merged PRs**: 1990 · **Open PRs**: 48 · **Closed issues**: 420 · **Open issues**: 152 · **Commits**: 1645
+- **Releases**: 95 · **Merged PRs**: 1990 · **Open PRs**: 49 · **Closed issues**: 420 · **Open issues**: 152 · **Commits**: 1645
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 4 | 27 | 20 | 4 | 12 | 31 |
-| last60d | 2026-10-26 | 10 | 87 | 24 | 14 | 17 | 90 |
-| 90d | 2026-09-26 | 13 | 125 | 33 | 19 | 26 | 114 |
-| last180d | 2026-06-28 | 19 | 231 | 40 | 30 | 36 | 212 |
-| 360d | 2025-12-30 | 30 | 543 | 43 | 50 | 52 | 479 |
-| last720d | 2025-01-04 | 63 | 1051 | 48 | 109 | 85 | 885 |
+| 30d | 2026-11-26 | 3 | 27 | 21 | 4 | 12 | 31 |
+| last60d | 2026-10-27 | 10 | 87 | 24 | 14 | 17 | 90 |
+| 90d | 2026-09-27 | 13 | 125 | 34 | 19 | 26 | 114 |
+| last180d | 2026-06-29 | 19 | 231 | 41 | 30 | 36 | 212 |
+| 360d | 2025-12-31 | 30 | 536 | 44 | 50 | 52 | 479 |
+| last720d | 2025-01-05 | 63 | 1051 | 49 | 109 | 85 | 885 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for cedar lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:43:40Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:26:31Z._
