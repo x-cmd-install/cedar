@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,992 · **Forks**: 217 · **Open issues**: 573 · **Contributors**: 83
+- **Stars**: 1,996 · **Forks**: 219 · **Open issues**: 574 · **Contributors**: 83
 
 ## Totals (cumulative)
 
-- **Releases**: 95 · **Merged PRs**: 1990 · **Open PRs**: 50 · **Closed issues**: 420 · **Open issues**: 153 · **Commits**: 1645
+- **Releases**: 95 · **Merged PRs**: 1990 · **Open PRs**: 51 · **Closed issues**: 420 · **Open issues**: 154 · **Commits**: 1645
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 3 | 26 | 22 | 4 | 13 | 24 |
-| last60d | 2026-10-29 | 10 | 78 | 25 | 13 | 15 | 74 |
-| 90d | 2026-09-29 | 13 | 123 | 35 | 19 | 26 | 111 |
-| last180d | 2026-07-01 | 19 | 228 | 42 | 30 | 37 | 204 |
-| 360d | 2026-01-02 | 30 | 532 | 45 | 49 | 52 | 464 |
-| last720d | 2025-01-07 | 63 | 1045 | 50 | 109 | 85 | 881 |
+| 30d | 2026-11-29 | 3 | 26 | 23 | 4 | 14 | 0 |
+| last60d | 2026-10-30 | 10 | 76 | 26 | 13 | 16 | 0 |
+| 90d | 2026-09-30 | 13 | 120 | 36 | 19 | 27 | 0 |
+| last180d | 2026-07-02 | 19 | 223 | 43 | 30 | 38 | 0 |
+| 360d | 2026-01-03 | 30 | 532 | 46 | 49 | 53 | 0 |
+| last720d | 2025-01-08 | 63 | 1044 | 51 | 109 | 86 | 879 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for cedar lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:12:07Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:10:08Z._
