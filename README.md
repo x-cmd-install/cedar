@@ -26,7 +26,7 @@ Total: **205,328** lines of code across **476** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.2 / 10**
+Overall score: **7.1 / 10**
 
 Lowest-scoring checks:
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,999 · **Forks**: 221 · **Open issues**: 574 · **Contributors**: 86
+- **Stars**: 2,001 · **Forks**: 221 · **Open issues**: 575 · **Contributors**: 86
 
 ## Totals (cumulative)
 
-- **Releases**: 95 · **Merged PRs**: 2000 · **Open PRs**: 41 · **Closed issues**: 422 · **Open issues**: 152 · **Commits**: 1655
+- **Releases**: 95 · **Merged PRs**: 2000 · **Open PRs**: 42 · **Closed issues**: 422 · **Open issues**: 153 · **Commits**: 1655
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 3 | 35 | 15 | 6 | 12 | 34 |
-| last60d | 2026-11-01 | 10 | 85 | 18 | 15 | 14 | 84 |
-| 90d | 2026-10-02 | 13 | 128 | 28 | 21 | 22 | 121 |
-| last180d | 2026-07-04 | 19 | 232 | 33 | 32 | 36 | 214 |
-| 360d | 2026-01-05 | 30 | 538 | 36 | 51 | 51 | 474 |
-| last720d | 2025-01-10 | 63 | 1051 | 41 | 111 | 84 | 885 |
+| 30d | 2026-12-02 | 3 | 32 | 16 | 6 | 11 | 34 |
+| last60d | 2026-11-02 | 10 | 83 | 19 | 15 | 14 | 84 |
+| 90d | 2026-10-03 | 13 | 128 | 29 | 21 | 23 | 121 |
+| last180d | 2026-07-05 | 19 | 232 | 34 | 32 | 37 | 214 |
+| 360d | 2026-01-06 | 30 | 538 | 37 | 51 | 52 | 474 |
+| last720d | 2025-01-11 | 63 | 1051 | 42 | 111 | 85 | 885 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for cedar lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:03:27Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:27:30Z._
